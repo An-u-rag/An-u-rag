@@ -10,8 +10,6 @@
 - I am also working on improving my Game Development skills in Unity3D and C#. 
 - Improving my grasp on Deep Learning, Computer Vision and Computer Graphics through projects.
 
-- Founded Cosmoteem 2020. You can check the website here https://cosmoteem.com. Still being worked and will be worked on in the future to include more features. 
-
 - 💞️ I’m looking to collaborate on Computer Vision/Graphics, Extended Reality and Game Development research or projects.
 
 - 📫 How to reach me : anuragparcha315@gmail.com or you could contact me on linkedIn at https://www.linkedin.com/in/anuragparcha/.
