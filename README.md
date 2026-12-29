@@ -14,7 +14,7 @@
 
 - 💞️ I’m looking to collaborate on Computer Vision/Graphics, Extended Reality and Game Development research or projects.
 
-- 📫 How to reach me : apa144@sfu.ca or you could contact me on linkedIn at https://www.linkedin.com/in/anuragparcha/.
+- 📫 How to reach me : anuragparcha315@gmail.com or you could contact me on linkedIn at https://www.linkedin.com/in/anuragparcha/.
 
 
 <!---
